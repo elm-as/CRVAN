@@ -1,0 +1,127 @@
+{
+  "dataset": {
+    "train_customers": 5822,
+    "train_owners": 348,
+    "test_customers": 4000,
+    "test_owners": 238
+  },
+  "kpis": {
+    "lightgbm_hits": 119,
+    "logistic_hits": 117,
+    "rule_hits": 96,
+    "winning_entry_hits": 121,
+    "random_expectation": 47.599999999999994,
+    "share_owners_with_car_level_6": 0.7528735632183908
+  },
+  "official_test": [
+    {
+      "model": "two_variable_rule",
+      "hits_top_800": 96,
+      "boot_p05": 83.0,
+      "boot_p95": 113.0
+    },
+    {
+      "model": "naive_bayes",
+      "hits_top_800": 102,
+      "boot_p05": 86.0,
+      "boot_p95": 118.0
+    },
+    {
+      "model": "logistic",
+      "hits_top_800": 117,
+      "boot_p05": 100.0,
+      "boot_p95": 134.0
+    },
+    {
+      "model": "lightgbm",
+      "hits_top_800": 119,
+      "boot_p05": 104.0,
+      "boot_p95": 138.0
+    }
+  ],
+  "pairwise": {
+    "best_model": "lightgbm",
+    "share_of_resamples_best_beats": {
+      "two_variable_rule": 1.0,
+      "naive_bayes": 0.992,
+      "logistic": 0.7
+    },
+    "random_expectation": 47.599999999999994,
+    "winning_entry_hits": 121,
+    "policy_owners_in_test": 238
+  },
+  "cross_validation": [
+    {
+      "model": "two_variable_rule",
+      "mean": 116.0515021459,
+      "std": 11.7275545247,
+      "min": 89.2703862661,
+      "max": 140.7725321888
+    },
+    {
+      "model": "naive_bayes",
+      "mean": 109.1845493562,
+      "std": 14.1218456987,
+      "min": 78.9699570815,
+      "max": 137.339055794
+    },
+    {
+      "model": "logistic",
+      "mean": 119.8969957082,
+      "std": 14.0842301005,
+      "min": 89.2703862661,
+      "max": 137.339055794
+    },
+    {
+      "model": "lightgbm",
+      "mean": 125.2532188841,
+      "std": 14.056301796,
+      "min": 106.4377682403,
+      "max": 154.5064377682
+    }
+  ],
+  "car_policy_lift": [
+    {
+      "car_policy_level": 0,
+      "customers": 2845,
+      "owners": 72,
+      "owner_rate": 0.0253075571,
+      "lift": 0.4233925217
+    },
+    {
+      "car_policy_level": 4,
+      "customers": 1,
+      "owners": 0,
+      "owner_rate": 0.0,
+      "lift": 0.0
+    },
+    {
+      "car_policy_level": 5,
+      "customers": 613,
+      "owners": 14,
+      "owner_rate": 0.0228384992,
+      "lift": 0.3820854662
+    },
+    {
+      "car_policy_level": 6,
+      "customers": 2319,
+      "owners": 262,
+      "owner_rate": 0.1129797326,
+      "lift": 1.8901379409
+    },
+    {
+      "car_policy_level": 7,
+      "customers": 41,
+      "owners": 0,
+      "owner_rate": 0.0,
+      "lift": 0.0
+    },
+    {
+      "car_policy_level": 8,
+      "customers": 3,
+      "owners": 0,
+      "owner_rate": 0.0,
+      "lift": 0.0
+    }
+  ]
+}
